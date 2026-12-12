@@ -1,0 +1,4 @@
+mode,median_ms,p95_ms,avg_submitted,avg_culled,avg_low_lod
+baseline,45.3575,48.5801,235010,0,0
+cull,41.7579,46.1392,189736,419.208,0
+lod,21.3987,28.1888,47015.5,419.208,1486.67
