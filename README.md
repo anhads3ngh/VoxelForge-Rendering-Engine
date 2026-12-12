@@ -80,7 +80,3 @@ References: [Roblox performance optimization](https://create.roblox.com/docs/per
 ## Limitations and next steps
 
 CPU-only, serial rasterization with no GPU API, texture sampling, shadows, occlusion culling, or production-grade asset loading. Side-plane clipping is handled by conservative object rejection and framebuffer bounds, not full homogeneous triangle clipping. Flat-shaded boxes are deliberately synthetic. Improve with a spatial hierarchy, top-left raster fill convention, mesh simplification with geometric error, tile-based parallel rasterization, real imported meshes and a Vulkan/OpenGL backend. Profile each change and preserve correctness tests.
-
-## Development notes
-
-AI-assisted educational prototype; independent of Roblox. Studio execution and hosted CI results are not yet verified.
